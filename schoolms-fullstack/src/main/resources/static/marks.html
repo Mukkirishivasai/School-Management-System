@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marks</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<div id="sidebar"></div>
+
+<div class="content">
+
+<!-- ADD MARK -->
+<div class="card">
+    <h3>Add Mark</h3>
+
+    <select id="studentSelect"></select>
+    <select id="subjectSelect"></select>
+    <select id="examSelect"></select>
+    <input type="number" id="score" placeholder="Score">
+
+    <button onclick="addMark()">Add</button>
+</div>
+
+<!-- FILTER -->
+<div class="card">
+    <h3>Filter Marks</h3>
+
+    <select id="filterStudent"></select>
+    <select id="filterSubject"></select>
+    <select id="filterExam"></select>
+    <input type="number" id="minScore" placeholder="Min Score">
+
+    <button onclick="loadMarks()">Apply Filter</button>
+</div>
+
+<!-- TABLE -->
+<div class="card">
+    <h3>Marks List</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Student</th>
+                <th>Subject</th>
+                <th>Exam</th>
+                <th>Score</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="markTable"></tbody>
+    </table>
+</div>
+
+</div>
+
+
+
+<script src="/js/config.js"></script>
+<script src="/js/marks.js"></script>
+
+<script>
+    loadComponent("header", "/components/header.html");
+    loadComponent("sidebar", "/components/sidebar.html");
+</script>
+
+</body>
+</html>

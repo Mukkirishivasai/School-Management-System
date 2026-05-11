@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subjects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<div id="sidebar"></div>
+
+<div class="content">
+
+<div class="card">
+    <h3>Add Subject</h3>
+    <input id="subjectName" placeholder="Subject Name">
+    <button onclick="addSubject()">Add</button>
+</div>
+
+<div class="card">
+    <h3>Subject List</h3>
+    <button onclick="loadSubjects()">Load</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="subjectTable"></tbody>
+    </table>
+</div>
+
+</div>
+
+
+
+<script src="/js/config.js"></script>
+<script src="/js/subjects.js"></script>
+
+<script>
+    loadComponent("header", "/components/header.html");
+    loadComponent("sidebar", "/components/sidebar.html");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="header">School Management System</div>
+
+<div class="sidebar">
+    <a href="/index.html">Dashboard</a>
+    <a href="/students.html">Students</a>
+    <a href="/subjects.html">Subjects</a>
+    <a href="/exams.html">Exams</a>
+    <a href="/marks.html">Marks</a>
+    <a href="/analytics.html">Analytics</a>
+</div>
+
+<div class="content">
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>Manage students, exams, and performance easily.</p>
+      
+
+    </div>
+</div>
+
+
+<script src="/js/config.js"></script>
+<script src="/js/index.js"></script>
+
+<script>
+    loadComponent("header", "/components/header.html");
+    loadComponent("sidebar", "/components/sidebar.html");
+</script>
+</body>
+</html>

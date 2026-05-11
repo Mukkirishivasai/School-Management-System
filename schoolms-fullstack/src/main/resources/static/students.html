@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<!-- COMPONENTS -->
+<div id="header"></div>
+<div id="sidebar"></div>
+
+<div class="content">
+
+<div class="card">
+    <h3>Add Student</h3>
+    <input id="firstName" placeholder="First Name">
+    <input id="lastName" placeholder="Last Name">
+    <input id="year" placeholder="Year">
+    <button onclick="addStudent()">Add</button>
+</div>
+
+<div class="card">
+    <h3>Student List</h3>
+    <button onclick="loadStudents()">Load</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Name</th><th>Year</th><th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+</div>
+
+</div>
+
+
+
+<script src="/js/config.js"></script>
+<script src="/js/students.js"></script>
+
+<script>
+    window.onload = function() {
+        loadComponent("header", "/components/header.html");
+        loadComponent("sidebar", "/components/sidebar.html");
+    }
+</script>
+
+
+</body>
+</html>
